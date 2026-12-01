@@ -1,0 +1,8 @@
+.gradle/
+build/
+.idea/
+.kotlin/
+*.iml
+out/
+# Advent of Code inputs should not be committed
+inputs/
