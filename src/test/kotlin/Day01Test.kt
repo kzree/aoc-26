@@ -3,14 +3,32 @@ import kotlin.test.assertEquals
 
 class Day01Test {
     private val example = """
-        replace
-        with
-        example
+    57
+    57
+    55
+    57
+    76
+    78
+    57
+    45
+    43
+    78
+    43
+    76
+    43
+    78
+    57
+    45
+    57
+    76
+    43
+    43
+    76
     """.trimIndent().lines()
 
     @Test
-    fun part1() = assertEquals(3, Day01.part1(example))
+    fun part1() = assertEquals(186276, Day01.part1(example))
 
     @Test
-    fun part2() = assertEquals(3, Day01.part2(example))
+    fun part2() = assertEquals(193050, Day01.part2(example))
 }

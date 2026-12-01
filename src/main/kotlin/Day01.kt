@@ -1,10 +1,24 @@
 object Day01 {
     fun part1(input: List<String>): Int {
-        return input.size
+        val map = input.groupingBy { it.toInt() }.eachCount()
+
+        val topThree = map.entries
+            .sortedByDescending { it.value }
+            .take(3)
+            .map { it.key }
+
+        return topThree.fold(1) { acc, n -> acc * n }
     }
 
     fun part2(input: List<String>): Int {
-        return input.size
+        val map = input.groupingBy { it.toInt() }.eachCount()
+
+        val bottomThree = map.entries
+            .sortedBy { it.value }
+            .take(3)
+            .map { it.key }
+
+        return bottomThree.fold(1) { acc, n -> acc * n }
     }
 }
 
