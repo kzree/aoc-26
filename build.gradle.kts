@@ -27,4 +27,8 @@ tasks.named<JavaExec>("run") {
 tasks.test {
     useJUnitPlatform()
     workingDir = rootDir
+    testLogging {
+        events("failed")
+        exceptionFormat = org.gradle.api.tasks.testing.logging.TestExceptionFormat.FULL
+    }
 }
