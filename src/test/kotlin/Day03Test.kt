@@ -3,19 +3,29 @@ import kotlin.test.assertEquals
 
 class Day03Test {
     private val example = """
-        #...#
-        .....
-        ..#.#
-        .....
-        #.#.#
+    #...#
+    .....
+    ..#.#
+    .....
+    #.#.#
     """.trimIndent().lines()
 
     private val fullExample = """
-#####
-#####
-#####
-#####
-#####
+    #####
+    #####
+    #####
+    #####
+    #####
+    """.trimIndent().lines()
+
+    private val fullExampleLarge = """
+    #######
+    #######
+    #######
+    #######
+    #######
+    #######
+    #######
     """.trimIndent().lines()
 
     private val exampleFive = """
@@ -24,6 +34,24 @@ class Day03Test {
     #.#.#
     .....
     #.#.#
+    """.trimIndent().lines()
+
+    private val rotatedSixExample = """
+    ..#....
+    ....#..
+    .#....#
+    ...#...
+    #....#.
+    ..#....
+    ....#..
+    """.trimIndent().lines()
+
+    private val simple = """
+    #.#.#
+    .....
+    #.#..
+    .....
+    #...#
     """.trimIndent().lines()
 
     @Test
@@ -36,5 +64,11 @@ class Day03Test {
     fun part1__fiveSquares() = assertEquals(5, Day03.part1(exampleFive))
 
     @Test
-    fun part2() = assertEquals(0, Day03.part2(example))
+    fun part2() = assertEquals(6, Day03.part2(rotatedSixExample))
+
+    @Test
+    fun part2__simple() = assertEquals(2, Day03.part2(simple))
+
+    @Test
+    fun part2__fullField() = assertEquals(196, Day03.part2(fullExampleLarge))
 }
